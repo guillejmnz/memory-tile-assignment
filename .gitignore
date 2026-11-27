@@ -1,0 +1,7 @@
+build/
+bin/
+bin-int/
+.vs/
+vendor/raylib/
+vendor/raylib.zip
+vendor/raylib_extract/
